@@ -1,0 +1,155 @@
+.topbar{
+background-color: darkslateblue;
+}
+
+ul{
+    list-style-type: none;
+    overflow: hidden;
+}
+
+li{
+    float: left;
+}
+
+li a{
+    color: white;
+    text-align: center;
+    padding: 16px 16px;
+    text-decoration: none;
+    display: block;
+}
+
+li a:hover{
+    background: #99c999;
+    color: black;
+}
+
+body {
+    background-color: burlywood;
+    font-family: 'Times New Roman', Times, serif;
+}
+
+h1 {
+    text-align: center;
+    font-weight: 300px;
+}
+
+img {
+    width: 100%;
+    height: 240px;
+    object-fit: cover;
+}
+
+.contentmain {
+    background-color: darkkhaki;
+}
+
+.contenttitle {
+    text-align: center;
+}
+
+.contentset {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.contentset>div{
+    width: 25%;
+}
+
+.contentinside{
+    background-color: darksalmon;
+    padding: 20px;
+    margin-bottom: 10px;
+    border-width: 2px;
+    border-style: hidden;
+}
+
+.playbutton {
+    background: #cad8ca;
+    color: rgb(15, 13, 13);
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+}
+
+.playbutton:hover {
+background-color: azure;
+color: black;
+}
+
+.loginframe {
+    width: 360px;
+    background: white;
+    margin: 80px auto;
+    padding: 30px 20px;
+}
+
+.loginform{
+    box-sizing: border-box;
+    width: 100%;
+    padding: 10px;
+    font-size: 11pt;
+    margin-bottom: 20px;
+}
+
+.loginbutton {
+    background: #cad8ca;
+    color: darkslateblue;
+    font-size: 11pt;
+    width: 100%;
+    border: none;
+    border-radius: 5px;
+    padding: 10px 20px;
+    cursor: pointer;
+}
+
+.loginbutton:hover{
+ background: #cad8ca;
+ color: black;
+}
+
+.logoutframe {
+    width: 360px;
+    background: wheat;
+    margin: 80px auto;
+    padding: 30px 20px;
+    border-color: black;
+    border-radius: 10px;
+    border-width: 1px;
+    border-style: solid;
+}
+
+.logoutbutton{
+    background: green;
+     color: #cad8ca;
+     font-size: 11px;
+     width: 100%;
+     border: none;
+     border-radius: 5px;
+     border-width: 2px;
+     padding: 10px 20px;
+     cursor: pointer;
+}
+
+.audioplayer{
+    width: 360px;
+    background: white;
+    margin: 80px auto;
+    padding: 30px 20px;
+    border-radius: 10px;
+    box-shadow: 4px 6px black;
+    text-align: center;
+}
+
+.audioplayer > img{
+    width: 100%;
+    margin-top: 10px;
+}
+
+audio{
+    width: 100px;
+}
